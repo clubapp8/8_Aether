@@ -22,15 +22,13 @@ pub const SNI_VAR: &str = "AETHER_MASQUE_SNI";
 pub const SNI_LIST_VAR: &str = "AETHER_MASQUE_SNI_LIST";
 
 /// The names auto mode tries, best first.
-pub const CANDIDATES: [&str; 8] = [
-    "chatgpt.com",
-    "discord.com",
-    "spotify.com",
-    "cloudflare.com",
+pub const CANDIDATES: [&str; 6] = [
     "www.cloudflare.com",
+    "chatgpt.com",
+    "cloudflare.com",
+    "spotify.com",
     "cloudflareaccess.com",
     "consumer-masque.cloudflareclient.com",
-    "one.one.one.one",
 ];
 
 pub const FAMILY_V4: &str = "v4";
@@ -618,11 +616,11 @@ mod tests {
     #[tokio::test]
     async fn the_first_candidate_is_the_top_of_the_list() {
         let _options = crate::tls::hold_options().await;
-        assert_eq!(first_candidate(), "chatgpt.com");
+        assert_eq!(first_candidate(), "www.cloudflare.com");
         crate::settings::set(SNI_LIST_VAR, "bad name,x.example.test,y.example.test");
         assert_eq!(first_candidate(), "x.example.test");
         crate::settings::set(SNI_LIST_VAR, "1.1.1.1");
-        assert_eq!(first_candidate(), "chatgpt.com");
+        assert_eq!(first_candidate(), "www.cloudflare.com");
     }
 
     #[tokio::test]

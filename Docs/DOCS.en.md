@@ -305,9 +305,9 @@ among them, stops the core as it starts.
 `www.cloudflare.com`, while another name, such as `chatgpt.com`, still passes. It
 tests names once, when the tunnel is being set up, and never while data flows:
 
-- The candidates are `chatgpt.com`, `discord.com`, `spotify.com`, `cloudflare.com`,
-  `www.cloudflare.com`, `cloudflareaccess.com`,
-  `consumer-masque.cloudflareclient.com` and `one.one.one.one`, best first.
+- The candidates are `www.cloudflare.com`, `chatgpt.com`, `cloudflare.com`,
+  `spotify.com`, `cloudflareaccess.com` and
+  `consumer-masque.cloudflareclient.com`, best first.
   `--masque-sni-list a,b,c` (`AETHER_MASQUE_SNI_LIST`) replaces the list; a name in it
   that is no domain name is dropped with a warning, and a list with no valid name
   leaves the built-in one.

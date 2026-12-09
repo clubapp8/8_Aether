@@ -264,9 +264,8 @@ encrypt_then_mac، post_handshake_auth و بیش از یک قالب نقطه (po
 می‌شود. آزمایش نام‌ها فقط یک بار، موقع راه‌اندازی تونل انجام می‌شود و هیچ‌وقت وسط
 جریان داده نیست:
 
-- نامزدها به ترتیب اولویت `chatgpt.com`، `discord.com`، `spotify.com`، `cloudflare.com`،
-  `www.cloudflare.com`، `cloudflareaccess.com`، `consumer-masque.cloudflareclient.com` و
-  `one.one.one.one` هستند. `--masque-sni-list a,b,c` (یا `AETHER_MASQUE_SNI_LIST`) این
+- نامزدها به ترتیب اولویت `www.cloudflare.com`، `chatgpt.com`، `cloudflare.com`،
+  `spotify.com`، `cloudflareaccess.com` و `consumer-masque.cloudflareclient.com` هستند. `--masque-sni-list a,b,c` (یا `AETHER_MASQUE_SNI_LIST`) این
   فهرست را عوض می‌کند؛ نامی در آن که دامنه نباشد با یک هشدار کنار گذاشته می‌شود و اگر
   هیچ نام معتبری نماند، فهرست پیش‌فرض می‌ماند.
 - هر آزمایش یک بررسی واقعی MASQUE (connect-ip) روی یک گیت‌وی است، با همان حاملی که

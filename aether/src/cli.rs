@@ -184,11 +184,10 @@ TLS:
                            inside the encrypted ClientHello
   --masque-sni-list <a,b,c>
                            the names --masque-sni auto chooses from, best first
-                           (default chatgpt.com, discord.com, spotify.com,
-                           cloudflare.com, www.cloudflare.com,
+                           (default www.cloudflare.com, chatgpt.com,
+                           cloudflare.com, spotify.com,
                            cloudflareaccess.com,
-                           consumer-masque.cloudflareclient.com,
-                           one.one.one.one)
+                           consumer-masque.cloudflareclient.com)
   --tls-verify             hold the certificate of the MASQUE gateway to the
                            pins aether carries (on by default with --team;
                            AETHER_TLS_VERIFY=0 turns it off)
